@@ -652,3 +652,8 @@ header button {
     font-size: 13px;
   }
 }
+
+.deleteButton {
+  color: #a13e38;
+  border-color: #e3c4c1;
+}
