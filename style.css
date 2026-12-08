@@ -657,3 +657,12 @@ header button {
   color: #a13e38;
   border-color: #e3c4c1;
 }
+
+.coverEmpty {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #6d7d90;
+  font-size: 13px;
+}
